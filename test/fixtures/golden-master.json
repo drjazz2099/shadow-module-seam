@@ -1,0 +1,26 @@
+[
+  {
+    "input": { "tx_id": "t1", "amt_ct": 10000, "cc_cd": "CHF", "flg_vip": 0 },
+    "expected": { "tot_ct": 10250, "fee_ct": 250, "cc_cd": "CHF", "src_note": "standard" }
+  },
+  {
+    "input": { "tx_id": "t2", "amt_ct": 10000, "cc_cd": "CHF", "flg_vip": 1 },
+    "expected": { "tot_ct": 10150, "fee_ct": 150, "cc_cd": "CHF", "src_note": "standard" }
+  },
+  {
+    "input": { "tx_id": "t3", "amt_ct": 1234, "cc_cd": "CHF", "flg_vip": 0 },
+    "expected": { "tot_ct": 1264, "fee_ct": 30, "cc_cd": "CHF", "src_note": "standard" }
+  },
+  {
+    "input": { "tx_id": "t4", "amt_ct": 10000, "cc_cd": "EUR", "flg_vip": 0 },
+    "expected": { "tot_ct": 10250, "fee_ct": 250, "cc_cd": "EUR", "src_note": "standard" }
+  },
+  {
+    "input": { "tx_id": "t5", "amt_ct": 10000, "cc_cd": "CHF", "flg_vip": 0, "leg_grp": "PARTNER_1999" },
+    "expected": { "tot_ct": 10000, "fee_ct": 0, "cc_cd": "CHF", "src_note": "legacy-waiver-1999" }
+  },
+  {
+    "input": { "tx_id": "t6", "amt_ct": 80000, "cc_cd": "CHF", "flg_vip": 0, "leg_grp": "CATALOGUE_BULK" },
+    "expected": { "tot_ct": 80960, "fee_ct": 960, "cc_cd": "CHF", "src_note": "legacy-bulk-override" }
+  }
+]
